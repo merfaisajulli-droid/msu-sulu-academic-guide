@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MSU-Sulu Academic Guide</title>
+
+    <meta name="theme-color" content="#741f2b">
+
+    <!-- Connect the design -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- App installation settings -->
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<header>
+    <h1>MINDANAO STATE UNIVERSITY-SULU</h1>
+    <p>COLLEGE OF COMPUTING STUDIES</p>
+    <h2>ACADEMIC GUIDE</h2>
+</header>
+
+<main>
+
+    <section class="welcome">
+        <h2>Welcome, Student!</h2>
+        <p>
+            Subject Information and Academic Progress
+            Monitoring Application for BSIT and BSCS Students.
+        </p>
+    </section>
+
+    <section class="card" id="selection">
+
+        <h2>Select Your Program</h2>
+
+        <label for="program">Degree Program</label>
+        <select id="program">
+            <option value="">Choose Program</option>
+            <option value="BSIT">BS Information Technology</option>
+            <option value="BSCS">BS Computer Science</option>
+        </select>
+
+        <label for="year">Year Level</label>
+        <select id="year">
+            <option value="1">1st Year</option>
+            <option value="2">2nd Year</option>
+            <option value="3">3rd Year</option>
+            <option value="4">4th Year</option>
+        </select>
+
+        <label for="semester">Semester</label>
+        <select id="semester">
+            <option value="1">1st Semester</option>
+            <option value="2">2nd Semester</option>
+            <option value="3">Midyear / Summer</option>
+        </select>
+
+        <button id="showSubjects">View Subjects</button>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Academic Progress</h2>
+
+        <div class="stats">
+
+            <div class="stat">
+                <h3 id="gpa">--</h3>
+                <p>Weighted Grade Average</p>
+            </div>
+
+            <div class="stat">
+                <h3 id="progress">0%</h3>
+                <p>Completed Subjects</p>
+            </div>
+
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <p id="progressText">Select a program to begin.</p>
+
+    </section>
+
+    <section class="card">
+
+        <h2>Subject Information</h2>
+
+        <div id="subjectList">
+            <p>Please select your program first.</p>
+        </div>
+
+    </section>
+
+    <button id="changeProgram" class="secondary">
+        Change Program
+    </button>
+
+</main>
+
+<footer>
+    <p>MSU-Sulu Academic Guide</p>
+    <p>For BSIT and BSCS Students</p>
+</footer>
+
+<!-- Connect JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
